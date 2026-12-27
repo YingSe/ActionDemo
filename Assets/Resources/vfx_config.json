@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "Daoguang",
+      "prefabPath": "Vfx/Daoguang",
+      "hitId": "shouji",
+      "prewarm": 1,
+      "lifeTime": 1.5
+    },
+    {
+      "id": "Daoguang02",
+      "prefabPath": "Vfx/Daoguang02",
+      "hitId": "shouji",
+      "prewarm": 1
+    },
+    {
+      "id": "Daoguang03",
+      "prefabPath": "Vfx/Daoguang03",
+      "hitId": "shouji",
+      "prewarm": 1
+    },
+    {
+      "id": "Daoguang04",
+      "prefabPath": "Vfx/Daoguang04",
+      "hitId": "shouji",
+      "prewarm": 1
+    },
+    {
+      "id": "Daoguang05",
+      "prefabPath": "Vfx/Daoguang05",
+      "hitId": "shouji",
+      "prewarm": 1
+    },
+    {
+      "id": "Daoguang06",
+      "prefabPath": "Vfx/Daoguang06",
+      "hitId": "shouji",
+      "prewarm": 1
+    },
+    {
+      "id": "Daoguang07",
+      "prefabPath": "Vfx/Daoguang07",
+      "hitId": "shouji",
+      "prewarm": 1
+    },
+    {
+      "id": "Daoguang08",
+      "prefabPath": "Vfx/Daoguang08",
+      "hitId": "shouji",
+      "prewarm": 1
+    },
+    {
+      "id": "Daoguang09",
+      "prefabPath": "Vfx/Daoguang09",
+      "hitId": "shouji",
+      "prewarm": 1
+    },
+    {
+      "id": "shouji",
+      "prefabPath": "Vfx/shouji02",
+      "prewarm": 1
+    }
+  ]
+}

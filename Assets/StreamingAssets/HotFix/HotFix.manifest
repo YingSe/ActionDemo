@@ -1,0 +1,7 @@
+ManifestFileVersion: 0
+CRC: 2149265168
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: lua.bundle
+      Dependencies: {}

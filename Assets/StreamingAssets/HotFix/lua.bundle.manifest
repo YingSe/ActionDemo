@@ -1,0 +1,22 @@
+ManifestFileVersion: 0
+CRC: 3159756845
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 8ed1f990ae22bc83a68508786428213f
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 8ed1f990ae22bc83a68508786428213f
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/HotFix/Lua/main.lua.txt
+- Assets/HotFix/Lua/StartPanel.lua.txt
+- Assets/HotFix/Lua/MainPanel.lua.txt
+Dependencies: []
